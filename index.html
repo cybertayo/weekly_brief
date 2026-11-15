@@ -57,6 +57,66 @@ details.past summary { cursor: pointer; font-weight: 500; }
 </header>
 
 <!-- LATEST-ISSUE-START -->
+<article class="issue" id="issue-2026-11-16">
+  <div class="issue-head">
+    <h2>제4호 · 2026. 11. 16.(월)</h2>
+    <span class="period">대상 기간 2026.11.09 ~ 11.15</span>
+  </div>
+
+  <p class="sum"><b>이번 주 한 줄:</b> 프랑스 정부가 슈퍼마켓 약 700곳의 <b>냉장설비 제어장치</b> 공격을 이란 혁명수비대 산하 조직의 소행으로 공식 지목했습니다. 같은 주 보안제품 <b>업데이트 경로</b>와 <b>운영 협력사</b>를 거친 침해도 이어져, 반입 업데이트와 협력사 접속 경로를 점검해야 합니다.</p>
+
+  <h3 class="hi">① 폐쇄망·공급망 위협</h3>
+  <ul>
+    <li><span class="tag r">협력업체</span><a href="https://www.boannews.com/news/articleView.html?idxno=147242"><b>카카오워크, 운영사(디케이테크인) 경유 외부 접근으로 업무정보 유출 (11.13.)</b></a> — 11.09. 비정상 접근이 있었고 메일 본문·첨부파일명 등이 노출됐습니다. 침투 경로와 피해 범위는 조사 중입니다.
+      <span class="so">▶ 서비스 운영·유지보수 협력사의 접속 경로도 우리 보안 경계에 포함해 관리해야 합니다.</span></li>
+    <li><span class="tag r">공급망</span><a href="https://www.helpnetsecurity.com/2026/11/04/cpguard-update-supply-chain-compromised/"><b>서버 보안제품 cPGuard 업데이트 채널 탈취, 약 2,950대에 백도어 (기간 외, 11.04.)</b></a> — 탈취된 계정으로 가짜 업데이트를 올려 SSH 키·DB 비밀번호 등을 빼냈습니다. 업데이트 키 확보 경위는 조사 중입니다.
+      <span class="so">▶ 보안제품 자동 업데이트도 공격 경로가 됩니다. 반입 업데이트는 서명·해시 확인 후 적용해야 합니다.</span></li>
+  </ul>
+
+  <div class="two">
+    <div>
+      <h3>② 사건·사고</h3>
+      <ul>
+        <li><span class="tag r">보조설비</span><a href="https://therecord.media/france-blames-iran-for-fridge-cyberattacks">프랑스, 슈퍼마켓 약 700곳 냉장설비 공격을 이란 혁명수비대 소행으로 지목 (11.09.)</a> — 10월 공격으로 온도가 조작되고 경보가 꺼졌습니다. 파리 검찰은 국제 체포영장을 청구했고, 이란은 부인했습니다.</li>
+        <li><span class="tag">협력업체</span><a href="https://fortune.com/2026/11/14/faa-ground-stop-telecom-router-cybersecurity-white-house-situation-room-national-security-apparatus-l3harris/">미 FAA 전국 이륙 중지, 협력업체 통신선 교체 작업이 원인 (11.14.)</a> — 작업 중 관제 라우터에 접속 요청이 몰려 일부 레이더 신호가 끊겼습니다. 당국은 사이버 공격이 아니라고 밝혔고, 원인은 조사 중입니다.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>③ 규제·정책</h3>
+      <ul>
+        <li><span class="tag r">원자력</span><a href="https://www.newcivilengineer.com/latest/edf-has-made-substantial-progress-on-cybersecurity-says-nuclear-regulator-13-11-2026/">영국 ONR, EDF 원전 사이버보안 "상당한 진전"… 규제 감시 한 단계 완화 (11.13.)</a> — 구형 시스템 위험 해소와 기술 통제 개선을 근거로 들었습니다.</li>
+        <li><span class="tag">해외</span><a href="https://www.ncsc.gov.uk/news/ncsc-scheme-help-critical-organisations-test-their-cyber-defences">영국 NCSC, 중요기반시설 대상 모의 공격 훈련 업체 인증제(CyAS) 시작 (11.11.)</a></li>
+        <li><span class="tag">해외</span><a href="https://www.cisa.gov/resources-tools/resources/post-quantum-questions-ask-your-vendors">미·호주 보안기관 "양자내성암호 전환, 공급업체에 물어볼 질문" 안내 (기간 외, 11.05.)</a> — 제어시스템 내장 암호도 대상입니다.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>④ 제어시스템 주요 취약점</h3>
+  <div class="tbl"><table>
+    <tr><th>제품</th><th>위험</th><th>조치</th></tr>
+    <tr><td><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-01">Siemens Spectrum Power 3·4·7·TG, Energy Engage, AMIS TS (CISA 11.12.)</a></td><td>심각 · CVSS 9.8 (v3.1), PHP 원격 코드 실행 · Siemens 제품 악용 보고 없음</td><td>일부 제품 패치 없음 — PHP 업데이트, 패치 전 네트워크 접근 제한</td></tr>
+    <tr><td><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-02">Siemens Desigo CC, Gridscale X (CISA 11.12.)</a></td><td>심각 · CVSS 9.8 (v3.1), 압축 라이브러리(Brotli) 메모리 손상 · 알려진 악용 없음</td><td>Gridscale X DSA 5.4·PSS®E 36.8.0 이상, Desigo CC는 .NET 보안 업데이트</td></tr>
+    <tr><td><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-03">Siemens Industrial Edge Management (CISA 11.12.)</a></td><td>심각 · CVSS 9.8 (v3.1), 같은 Brotli 결함 · 알려진 악용 없음</td><td>구성 앱 업데이트, Common Configurator는 수정 전까지 중지·방화벽 보호</td></tr>
+    <tr><td><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-04">Siemens RUGGEDCOM APE1808 (CISA 11.12.)</a></td><td>심각 · CVSS 9.8 (v3.1), 내장 PAN-OS의 Brotli 결함 · 알려진 악용 없음</td><td>PAN-OS 업데이트, Palo Alto 우회 조치 적용</td></tr>
+  </table></div>
+  <p class="note">이번 주 CISA ICS 권고문은 11.12. Siemens 5건이 전부였습니다(APE1808은 2건). CISA KEV는 11.09.·11.10.·11.13. 등재분이 Outlook·Check Point 등 IT 제품이었고, 산업제어 제품 등재는 확인하지 못했습니다(조사 중).</p>
+
+  <h3 class="hi">⑤ 이번 주 점검 제안</h3>
+  <ul>
+    <li><b>자동 업데이트</b> — 제어망·폐쇄망 장비의 보안·관리 소프트웨어 자동 업데이트 해제 여부, 반입 전 서명·해시 확인</li>
+    <li><b>협력업체 작업·접속</b> — 유지보수 계정과 원격 접속 경로 목록을 최신화하고, 통신선·장비 교체 작업은 사전 승인·감독</li>
+    <li><b>Siemens 제품군</b> — Spectrum Power, Desigo CC, RUGGEDCOM APE1808 등 사용 여부와 버전 확인</li>
+  </ul>
+
+  <p class="note">공개 보도·권고문을 Claude가 요약했습니다. 제목을 누르면 원문이 열리며, 인용·조치 전 원문 확인이 필요합니다.</p>
+</article>
+<!-- LATEST-ISSUE-END -->
+
+
+<section class="archive">
+  <h2>지난 호</h2>
+  <!-- ARCHIVE-START -->
+  <details class="past"><summary>제3호 · 2026. 11. 9.(월) · 2026.11.02 ~ 11.08</summary>
 <article class="issue" id="issue-2026-11-09">
   <div class="issue-head">
     <h2>제3호 · 2026. 11. 9.(월)</h2>
@@ -104,12 +164,7 @@ details.past summary { cursor: pointer; font-weight: 500; }
 
   <p class="note">공개 보도·권고문을 Claude가 요약했습니다. 제목을 누르면 원문이 열리며, 인용·조치 전 원문 확인이 필요합니다.</p>
 </article>
-<!-- LATEST-ISSUE-END -->
-
-
-<section class="archive">
-  <h2>지난 호</h2>
-  <!-- ARCHIVE-START -->
+</details>
   <details class="past"><summary>제2호 · 2026. 11. 4.(수) · 2026.10.26 ~ 11.04</summary>
 <article class="issue" id="issue-2026-11-04">
   <div class="issue-head">
