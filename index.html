@@ -57,6 +57,66 @@ details.past summary { cursor: pointer; font-weight: 500; }
 </header>
 
 <!-- LATEST-ISSUE-START -->
+<article class="issue" id="issue-2026-11-30">
+  <div class="issue-head">
+    <h2>제6호 · 2026. 11. 30.(월)</h2>
+    <span class="period">대상 기간 2026.11.23 ~ 11.29</span>
+  </div>
+
+  <p class="sum"><b>이번 주 한 줄:</b> 한국전력 고객 플랫폼과 <b>전자조달시스템</b>에서 약 152만 명의 정보가 유출돼 개인정보위가 조사에 착수했고, CISA는 냉동·공조 제어장치 <b>Danfoss AK-SM</b> 결함을 '악용 사례 있음'으로 등재했습니다. 협력사 계정 정보 유출에 따른 사칭과 보조설비 제어장치 노출을 함께 점검해야 합니다.</p>
+
+  <h3 class="hi">① 폐쇄망·공급망 위협</h3>
+  <ul>
+    <li><span class="tag r">공급망</span><a href="https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-supply-chain-flaws-in-network-appliances/"><b>네트워크 장비 '악용된 결함' 38건 중 33건이 내장 외부 구성요소 탓 (11.25.)</b></a> — Eclypsium 보고서에 따르면 PHP·Node.js·OpenSSH 등 장비에 묶여 들어간 구성요소 결함이 대부분이었습니다. PHP 결함은 11.20. 기준 Siemens 등 여러 제조사에서 수정이 끝나지 않았습니다.
+      <span class="so">▶ 제어 장비 안에 든 외부 구성요소도 공급망입니다. 납품업체에 구성요소 목록(SBOM)과 패치 계획을 요구해야 합니다.</span></li>
+    <li><span class="tag r">이동식매체</span><a href="https://www.news1.kr/it-science/security-hacking/6359444"><b>7년 전 USB 웜 '레타덥' 재활동, 감염된 옛 USB 꽂으면 추가 악성코드 설치 (기간 외, 11.19.)</b></a> — 공격자가 옛 명령 서버 도메인을 다시 등록해, 과거 감염된 USB가 연결되면 정보 탈취·랜섬웨어 유포 도구를 내려받게 합니다(카스퍼스키, 약 1만 5천 건 차단).
+      <span class="so">▶ 오래 보관한 USB도 반입 전 검사 대상입니다. 자동 실행 차단 상태를 확인해야 합니다.</span></li>
+  </ul>
+
+  <div class="two">
+    <div>
+      <h3>② 사건·사고</h3>
+      <ul>
+        <li><span class="tag r">에너지</span><a href="https://view.asiae.co.kr/article/2026112316075266478">한전 '한전ON' 65만·전자조달 86만여 명 정보 유출, 개인정보위 조사 착수 (11.23.)</a> — 주민번호·계좌 등이 포함됐고, 조달시스템에는 소속·사번·이메일도 있었습니다. 침투 경로와 공격 방식은 조사 중입니다.</li>
+        <li><span class="tag r">기반시설</span><a href="https://www.boannews.com/news/articleView.html?idxno=147550">스위스 NCSC, AI 에이전트 이용 공격 첫 확인… 기반시설 운영사 포함 (11.29.)</a> — 파악된 사례 모두 IT 시스템 장악으로 이어졌다고 밝혔습니다. 피해 기관과 공격 주체는 공개되지 않았습니다.</li>
+        <li><span class="tag">수도</span><a href="https://www.threatdown.com/blog/ransomware-water-plant-local-government/">미 동부 정수장에서 시작된 랜섬웨어, 관할 지자체망까지 확산 (11.24.)</a> — 48대를 격리했고 3대가 암호화됐습니다. 급수 차질은 보고되지 않았으며, 최초 침투 경로는 확인되지 않았습니다.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>③ 규제·정책</h3>
+      <ul>
+        <li><span class="tag r">국내</span><a href="https://boannews.com/news/articleView.html?idxno=147613">공공부문 해킹으로 비밀·개인정보 유출 시 기관장 등 감독자도 징계 (11.29.)</a> — 인사처 공무원 징계령 시행규칙 개정안 입법예고, 유출 시 최소 징계를 견책에서 감봉으로 높입니다.</li>
+        <li><span class="tag">해외</span><a href="https://www.bsigroup.com/en-GB/insights-and-media/media-centre/press-releases/2026/november/first-standards-to-support-the-eu-cyber-resilience-act-published/">EU 사이버복원력법(CRA) 첫 지원 표준 EN 40000-1-1·1-2 발간 (11.23.)</a> — 제품 수명주기 보안 위험관리를 다룹니다. 주요 의무는 2027.12.11.부터 적용됩니다.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>④ 제어시스템 주요 취약점</h3>
+  <div class="tbl"><table>
+    <tr><th>제품</th><th>위험</th><th>조치</th></tr>
+    <tr><td><a href="https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog">Danfoss AK-SM 800A 냉동·공조 제어장치, 기존 결함 3건 KEV 등재 (CISA 11.25.)</a></td><td><span class="kev">악용 사례 있음</span> · 경로 조작·입력 검증·인증 결함 (CVE-2023-25914, CVE-2023-25915, CVE-2025-41450)</td><td>제조사 권고 확인·업데이트, 인터넷 노출 차단</td></tr>
+    <tr><td><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03">Danfoss AK-SM 8xxA 5.4.0 이하 (CISA 11.24.)</a></td><td>심각 · CVSS 9.8 (v3.1), 인증 없이 원격 메모리 손상(코드 실행 가능성) · 알려진 악용 없음</td><td>패치 없음(5.5.x 예정) — 공인 IP 미할당, VPN 접속 제한, Strict Mode 사용</td></tr>
+    <tr><td><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01">AutomationDirect C-More EA9 Programming Software V6.80 이하 (CISA 11.24.)</a></td><td>높음 · CVSS 7.8 (v3.1), 조작된 프로젝트 파일을 열면 코드 실행 가능(이동식 매체 전달 포함) · 알려진 악용 없음</td><td>V6.81로 업데이트, 반입 매체 검사</td></tr>
+    <tr><td><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-02">Schneider Electric EcoStruxure Power Build Rapsody (CISA 11.24.)</a></td><td>보통 · CVSS 5.3 (v3.1), 조작된 SSD 파일을 열면 코드 실행 가능 · 악용 여부 언급 없음</td><td>지역별 수정 버전(2.9.x)으로 업데이트</td></tr>
+  </table></div>
+  <p class="note">이번 주 CISA ICS 권고문은 11.24. 3건이 전부였습니다. CISA KEV는 11.23.·11.24.·11.25. 등재분을 확인했고, 산업제어 제품은 11.25. Danfoss AK-SM 800A 3건이었습니다. KEV 등재는 악용 사례가 있다는 뜻이며, 어느 시설에서 악용됐는지는 밝혀지지 않았습니다.</p>
+
+  <h3 class="hi">⑤ 이번 주 점검 제안</h3>
+  <ul>
+    <li><b>냉동·공조 등 보조 제어장치</b> — Danfoss AK-SM 사용 여부와 버전, 웹 관리화면의 외부 접속 경로 확인</li>
+    <li><b>이동식 매체·프로젝트 파일</b> — 오래 보관한 USB도 반입 전 검사, 자동 실행 차단, HMI·설계 파일은 출처 확인 후 열기</li>
+    <li><b>협력사 정보 유출 대비</b> — 조달·협력사 포털 계정 정리, 유출 정보를 이용한 사칭 메일·접속 요청 주의 안내</li>
+  </ul>
+
+  <p class="note">공개 보도·권고문을 Claude가 요약했습니다. 제목을 누르면 원문이 열리며, 인용·조치 전 원문 확인이 필요합니다.</p>
+</article>
+<!-- LATEST-ISSUE-END -->
+
+
+<section class="archive">
+  <h2>지난 호</h2>
+  <!-- ARCHIVE-START -->
+  <details class="past"><summary>제5호 · 2026. 11. 23.(월) · 2026.11.16 ~ 11.22</summary>
 <article class="issue" id="issue-2026-11-23">
   <div class="issue-head">
     <h2>제5호 · 2026. 11. 23.(월)</h2>
@@ -109,12 +169,7 @@ details.past summary { cursor: pointer; font-weight: 500; }
 
   <p class="note">공개 보도·권고문을 Claude가 요약했습니다. 제목을 누르면 원문이 열리며, 인용·조치 전 원문 확인이 필요합니다.</p>
 </article>
-<!-- LATEST-ISSUE-END -->
-
-
-<section class="archive">
-  <h2>지난 호</h2>
-  <!-- ARCHIVE-START -->
+</details>
   <details class="past"><summary>제4호 · 2026. 11. 16.(월) · 2026.11.09 ~ 11.15</summary>
 <article class="issue" id="issue-2026-11-16">
   <div class="issue-head">
