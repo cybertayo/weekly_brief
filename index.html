@@ -57,6 +57,68 @@ details.past summary { cursor: pointer; font-weight: 500; }
 </header>
 
 <!-- LATEST-ISSUE-START -->
+<article class="issue" id="issue-2026-12-07">
+  <div class="issue-head">
+    <h2>제7호 · 2026. 12. 7.(월)</h2>
+    <span class="period">대상 기간 2026.11.30 ~ 12.06</span>
+  </div>
+
+  <p class="sum"><b>이번 주 한 줄:</b> 정식 다운로드·업데이트 경로로 악성 설치파일이 배포된 사례가 <b>SoftwareOK 유틸리티와 G.SKILL</b>에서 잇따라 나왔고, 미국 우라늄 생산시설은 <b>운전·제어 시스템</b> 침해 뒤 백업으로 복구해 재가동에 들어갔습니다. 반입 소프트웨어 검증과 제어시스템 백업 상태를 함께 점검해야 합니다.</p>
+
+  <h3 class="hi">① 폐쇄망·공급망 위협</h3>
+  <ul>
+    <li><span class="tag r">공급망</span><a href="https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/"><b>MS "Q-Dir·DesktopOK 공식 배포·업데이트 경로로 원격제어 악성코드 유포" (12.02.)</b></a> — 패키지 관리자·사내 배포 시스템을 거쳐 사용자 확인 없이 설치됐고, 정상 프로그램을 다시 깔아도 백도어는 남습니다. 변조 경위와 공격 주체는 확인되지 않았습니다.
+      <span class="so">▶ 사내 배포 저장소·미러에 들어간 설치파일도 검증 대상입니다. 반입 시 별도 신뢰 출처와 해시·서명을 대조해야 합니다.</span></li>
+    <li><span class="tag r">판매처</span><a href="https://cyberinsider.com/?p=350021"><b>메모리 제조사 G.SKILL 공식 다운로드 링크가 악성 설치파일로 연결 (12.04.)</b></a> — RGB 제어 소프트웨어 링크가 유사 도메인으로 바뀌어 악성코드 로더(HijackLoader)를 내려받게 했습니다. 링크 변조 시점·경위와 피해 규모는 확인되지 않았습니다.
+      <span class="so">▶ 하드웨어 제조사 홈페이지에서 받은 드라이버·유틸리티도 그대로 믿을 수 없습니다. 파일 크기·서명 이상 여부를 확인해야 합니다.</span></li>
+    <li><span class="tag r">협력업체</span><a href="https://www.dailysecu.com/news/articleView.html?idxno=209972"><b>상담 솔루션 업체 스펙트라 구독형 서버 침해, 네이트 고객 이메일 조회·추출 정황 (12.05.)</b></a> — 11.30.~12.02. 사내 서버와 고객사용 운영 서버 일부가 침해됐습니다. 피해 고객사 수와 실제 외부 유출 여부는 조사 중입니다.
+      <span class="so">▶ 고객센터·상담 등 위탁 서비스 업체에 맡긴 정보도 우리 정보입니다. 위탁 데이터 범위와 접근 권한을 확인해야 합니다.</span></li>
+  </ul>
+
+  <div class="two">
+    <div>
+      <h3>② 사건·사고</h3>
+      <ul>
+        <li><span class="tag r">원자력</span><a href="https://world-nuclear-news.org/articles/lance-restarts-operations-as-cybersecurity-incident-contained">미 와이오밍 Lance 우라늄 생산시설, 운전·제어 시스템 침해 후 백업 복구·단계적 재가동 (12.02.)</a> — 회사는 사고가 "완전히 차단"됐고 데이터 유출 증거는 없다고 밝혔습니다. 정상 가동까지 4~6주가 걸리며, 침투 경로는 조사 중입니다.</li>
+        <li><span class="tag r">제어시스템</span><a href="https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html">이란 연계 조직, 미 수도·영 에너지 시설의 인터넷 노출 PLC 로직 변경·삭제 (12.03.)</a> — Unit 42 분석으로, 정상 산업용 프로토콜로 접속해 프로젝트 파일을 빼내고 HMI 표시값을 조작했습니다. 물리적 피해는 보고되지 않았습니다.</li>
+        <li><span class="tag r">전력</span><a href="https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/">일본 최대 발전사 JERA, 내부망 침입으로 협력사 정보 등 400여 건 유출 (12.01.)</a> — 발전설비와 전력 공급에는 영향이 없다고 밝혔습니다. 피해 범위는 조사 중입니다.</li>
+        <li><span class="tag">국내</span><a href="https://byline.network/2026/11/1130-4/">한국거래소 상장공시시스템에 악성코드, 공시 담당자 138명 정보 유출 (11.30.)</a> — 이름·회사 전화번호가 유출됐고 공시 변조는 확인되지 않았습니다. 침입 경로는 공개되지 않았으며, 금융당국이 현장점검 중입니다.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>③ 규제·정책</h3>
+      <ul>
+        <li><span class="tag r">국내</span><a href="https://www.dailysecu.com/news/articleView.html?idxno=209882">국방반도체법 12.10. 시행… 공급망 실태조사 매년 실시, 신뢰성 인증 도입 (12.01.)</a> — 인증이 악성 기능 삽입 등 보안 검증을 어디까지 포함할지는 세부 기준을 봐야 합니다.</li>
+        <li><span class="tag">해외</span><a href="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities">미 CISA·NSA·ONCD "AI 발전으로 암호체계 전환 서둘러야" 공동성명 (12.02.)</a> — 당장 광범위한 위협은 아니라면서도 에너지 등 기반시설의 양자내성암호 전환을 앞당기겠다고 밝혔습니다.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>④ 제어시스템 주요 취약점</h3>
+  <div class="tbl"><table>
+    <tr><th>제품</th><th>위험</th><th>조치</th></tr>
+    <tr><td><a href="https://certvde.com/en/advisories/VDE-2026-169/">CODESYS Control 런타임 26개 제품(여러 제조사 PLC 내장, CERT@VDE 11.30.)</a></td><td>심각 · CVSS 9.8 (v3.1), 인증 없이 원격 코드 실행 (CVE-2026-127148) · 악용 보고 없음, 공개 PoC 존재 보도(미검증)</td><td>3.5.22.50으로 업데이트, 리눅스·장비용은 4.24.0.0(12월 예정) — 그 전까지 온라인 서비스 포트 접근 제한</td></tr>
+    <tr><td><a href="https://certvde.com/en/advisories/VDE-2026-171/">CODESYS Control RTE (Beckhoff CX용 포함, CERT@VDE 11.30.)</a></td><td>높음 · CVSS 7.5 (v3.1), 조작된 TCP·UDP 패킷으로 통신 중단(서비스 거부) · 악용 언급 없음</td><td>3.5.22.50으로 업데이트</td></tr>
+    <tr><td><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01">WAGO PFC100·PFC200·CC100·TP600 등 OS 4.10.0 미만 (CISA 12.01.)</a></td><td>높음 · CVSS 8.8 (v3.1), 웹 관리화면으로 root 명령 실행·PROFIBUS 설정 변경 (저권한 계정 필요) · 알려진 악용 없음</td><td>펌웨어 4.10.0(FW32) 이상으로 업데이트, 웹 관리화면 접근 제한</td></tr>
+  </table></div>
+  <p class="note">이번 주 CISA ICS 권고문은 12.01. 1건(WAGO, 의료기기 2건 별도)만 확인했습니다. CISA KEV는 12.03.(Acronis)·12.04.(PingIDM, Azure API Management) 등재분을 확인했으나 IT 제품이었고, 산업제어 제품 등재는 확인하지 못했습니다(조사 중). CODESYS는 각 PLC 제조사의 별도 권고를 확인해야 합니다.</p>
+
+  <h3 class="hi">⑤ 이번 주 점검 제안</h3>
+  <ul>
+    <li><b>반입 소프트웨어·드라이버</b> — 제조사 홈페이지·패키지 관리자에서 받은 파일도 해시·서명·파일 크기 확인 후 반입, 사내 배포 저장소의 기존 설치파일 재검증</li>
+    <li><b>CODESYS 기반 PLC</b> — 사용 제품과 런타임 버전 파악, 제조사 펌웨어 일정 확인, 엔지니어링 PC 외 접근 차단</li>
+    <li><b>제어시스템 백업</b> — PLC 로직·HMI 프로젝트·운전 소프트웨어의 오프라인 백업 최신 여부와 복구 절차 점검</li>
+  </ul>
+
+  <p class="note">공개 보도·권고문을 Claude가 요약했습니다. 제목을 누르면 원문이 열리며, 인용·조치 전 원문 확인이 필요합니다.</p>
+</article>
+<!-- LATEST-ISSUE-END -->
+
+
+<section class="archive">
+  <h2>지난 호</h2>
+  <!-- ARCHIVE-START -->
+  <details class="past"><summary>제6호 · 2026. 11. 30.(월) · 2026.11.23 ~ 11.29</summary>
 <article class="issue" id="issue-2026-11-30">
   <div class="issue-head">
     <h2>제6호 · 2026. 11. 30.(월)</h2>
@@ -110,12 +172,7 @@ details.past summary { cursor: pointer; font-weight: 500; }
 
   <p class="note">공개 보도·권고문을 Claude가 요약했습니다. 제목을 누르면 원문이 열리며, 인용·조치 전 원문 확인이 필요합니다.</p>
 </article>
-<!-- LATEST-ISSUE-END -->
-
-
-<section class="archive">
-  <h2>지난 호</h2>
-  <!-- ARCHIVE-START -->
+</details>
   <details class="past"><summary>제5호 · 2026. 11. 23.(월) · 2026.11.16 ~ 11.22</summary>
 <article class="issue" id="issue-2026-11-23">
   <div class="issue-head">
